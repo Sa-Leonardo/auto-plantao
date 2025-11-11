@@ -1,0 +1,146 @@
+/* ---------- Configurações gerais ---------- */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #b6b9bd;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+}
+
+/* ---------- Títulos ---------- */
+h1 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.titulo {
+  font-size: 24px;
+  text-align: center;
+}
+
+.exemplo {
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+
+/* ---------- Container principal ---------- */
+.container {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 40px 60px;
+  width: 700px;
+  max-width: 90%;
+}
+
+/* ---------- Inputs e botões ---------- */
+ textarea, input, select {
+  width: 100%;
+  display: block;
+  margin-bottom: 10px;
+  font-size: 17px;
+}
+
+
+textarea {
+  margin-top: 8px;
+  height: 100px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  resize: none;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* ---------- Botão ---------- */
+button {
+  display: block;
+  margin: 20px auto 0;
+  background-color: #9429b4;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  text-align: center;
+  height: 60px;
+  width: 180px;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #1e9f74;
+}
+
+/* ---------- Resultados e plantão ---------- */
+.resultado {
+  margin-top: 25px;
+  background: #ecf0f1;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.turno {
+  margin-bottom: 10px;
+  background: #f7f9fa;
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 5px solid #9429b4;
+}
+
+/* ---------- Gerenciador de plantão ---------- */
+.gerenciador {
+  margin-top: 30px;
+  background: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+}
+
+.gerenciador h2 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.info-plantao {
+  background: #f3f6f8;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.info-plantao strong {
+  color: #9429b4;
+}
+
+.faltando {
+  background: #fff3cd;
+  color: #856404;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-top: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.completo {
+  background: #d4edda;
+  color: #155724;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-top: 10px;
+  text-align: center;
+  font-weight: bold;
+}
