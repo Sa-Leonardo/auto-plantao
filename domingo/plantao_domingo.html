@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plantão de Domingo</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="titulo">🌞 Plantão de Domingo</h1>
+    <p class="exemplo">Preencha a lista de funcionários e gere o plantão automaticamente.</p>
+
+    <!-- Campo para nomes do turno da manhã -->
+    <label for="nomesManha"><strong>Funcionários - Turno da Manhã</strong></label>
+    <textarea id="nomesManha" placeholder="Digite um nome por linha..."></textarea>
+
+    <!-- Campo para nomes do turno da tarde -->
+    <label for="nomesTarde"><strong>Funcionários - Turno da Tarde</strong></label>
+    <textarea id="nomesTarde" placeholder="Digite um nome por linha..."></textarea>
+
+    <button class="gerar" id="gerarPlantao">Gerar Plantão</button>
+
+    <div class="resultado" id="resultado"></div>
+
+    <div class="gerenciador" id="gerenciador">
+      <h2>Gerenciador de Vagas</h2>
+      <div id="statusVagas"></div>
+    </div>
+
+    <button class="gerar" onclick="voltarInicio()">⬅️ Voltar à Seleção</button>
+  </div>
+
+  <script src="domingo.js"></script>
+</body>
+</html>

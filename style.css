@@ -9,6 +9,42 @@ body {
   padding: 40px;
 }
 
+/* ---------- Tela de seleção de plantão ---------- */
+.selecao-plantao {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.btn-plantao {
+  background-color: #9429b4;
+  color: white;
+  border: none;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.btn-plantao span {
+  font-size: 14px;
+  font-weight: normal;
+  opacity: 0.9;
+}
+
+.btn-plantao:hover {
+  background-color: #1e9f74;
+  transform: scale(1.03);
+}
+
+
 /* ---------- Títulos ---------- */
 h1 {
   color: #2c3e50;
@@ -62,7 +98,7 @@ input, select {
 }
 
 /* ---------- Botão ---------- */
-button {
+.gerar {
   display: block;
   margin: 20px auto 0;
   background-color: #9429b4;
